@@ -1,0 +1,13 @@
+
+POST http://localhost:5000/api/rag/chat?userQuery=سلام، خودت رو معرفی کن
+Content-Type: application/json
+
+
+
+### ۱. بارگذاری سند در RAG
+POST http://localhost:5000/api/rag/ingest?title=سیاست مرخصی&text=طبق قوانین سال ۱۴۰۳ مرخصی استحقاقی ۲۶ روز است. درخواست بیش از ۳ روز باید از دو هفته قبل تایید شود.
+Content-Type: application/json
+  
+### ۲. چت با مدل qwen2.5-coder
+POST http://localhost:5000/api/rag/chat?userQuery=مرخصی استحقاقی چند روز است؟
+Content-Type: application/json
